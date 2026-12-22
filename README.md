@@ -2,6 +2,13 @@
 
 A crowdsourced map of ATM cash availability in Botswana. Think "Waze for cash": people standing at an ATM report whether it works, and everyone else sees the latest status before making the trip.
 
+## Finding an ATM
+
+| Kasane map | Individual ATMs | Machine details |
+| --- | --- | --- |
+| ![ATM Scout map of Kasane with numbered groups of ATMs, a Barclays pin and a list of nearby machines.](docs/screenshots/kasane-map.jpeg) | ![Map zoomed in on a mall with separate pins for Bank Gaborone, FNB and Barclays.](docs/screenshots/mall-map.jpeg) | ![Barclays ATM details showing unknown status, low confidence, no reports and the Report here button.](docs/screenshots/atm-details.jpeg) |
+| The map groups nearby ATMs so you can see where to start looking. | Zoom in to see individual machines and the banks that operate them. | With no reports yet, the status stays unknown. Tap “Report here” to start an update. |
+
 ## The problem
 
 In Botswana, ATMs often run out of cash, especially around month end, and there is no way to know before you get there. Drivers go from ATM to ATM, queue, and find the machine out of order or empty. ATM Scout lets people who are physically at an ATM share what they see, so others can plan.
